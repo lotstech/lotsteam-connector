@@ -4,7 +4,7 @@
   "description": "Connect a local machine or VPS to LotsTeam coding agents.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sivaguruayyadurai/lotsteam-connector"
+    "url": "https://github.com/lotstech/lotsteam-connector"
   },
   "type": "module",
   "bin": {
